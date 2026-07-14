@@ -1,0 +1,10 @@
+{
+  "devDependencies": {
+    "autoprefixer": "^10.5.0",
+    "postcss": "^8.5.10",
+    "tailwinds": "^0.0.0"
+  },
+  "dependencies": {
+    "lucide-react": "^1.8.0"
+  }
+}
